@@ -1,6 +1,6 @@
 # How to use TextGrabber2
 
-TextGrabber2 does not take screenshots, you use the system built-in keyboard shortcuts to **copy a portion of the screen to clipboard** and **open TextGrabber2 to recognize text**.
+TextGrabber2 does not take screenshots, you use the system built-in keyboard shortcuts to **copy a portion of the screen to clipboard** and **open TextGrabber2 to detect text**.
 
 By default, the keyboard shortcut for that is `Control-Shift-Command-4`, as mentioned [here](https://support.apple.com/en-us/102646).
 
