@@ -1,4 +1,4 @@
-## How to Capture Screen on Mac
+## Capture Screen on Mac
 
 TextGrabber2 does not take screenshots. Instead, you can use the system's built-in keyboard shortcuts to **copy a portion of the screen to the clipboard** and **open TextGrabber2 to detect text**.
 
@@ -7,3 +7,7 @@ By default, the keyboard shortcut for this action is `Control-Shift-Command-4`, 
 However, pressing `Control-Shift-Command-4` can be difficult, so it is recommended to remap it to a simpler combination. Please check out Apple's [documentation](https://support.apple.com/guide/mac-help/mchlp2271/mac) for details.
 
 I personally use `Shift-Command-2`, in case you're interested.
+
+## Connect to System Services
+
+TBD.
