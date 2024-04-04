@@ -1,4 +1,4 @@
-# How to Capture Screen on Mac
+## How to Capture Screen on Mac
 
 TextGrabber2 does not take screenshots. Instead, you can use the system's built-in keyboard shortcuts to **copy a portion of the screen to the clipboard** and **open TextGrabber2 to detect text**.
 
