@@ -12,7 +12,7 @@ I personally use `Shift-Command-2`, in case you're interested.
 
 TextGrabber2 offers a way to use [system services](https://support.apple.com/guide/mac-help/mchlp1012/mac), you can easily integrate your workflows, this includes the [Shortcuts app](https://support.apple.com/guide/shortcuts-mac/welcome/mac) support.
 
-A service is defined as simplify just two properties:
+A service is defined as simplify just two properties (both are required), for example:
 
 ```json
 {
