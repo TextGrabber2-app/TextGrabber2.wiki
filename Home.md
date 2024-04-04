@@ -11,3 +11,18 @@ I personally use `Shift-Command-2`, in case you're interested.
 ## Connect to System Services
 
 TextGrabber2 offers a way to use [system services](https://support.apple.com/guide/mac-help/mchlp1012/mac), you can easily integrate your workflows, this includes the [Shortcuts app](https://support.apple.com/guide/shortcuts-mac/welcome/mac) support.
+
+A service is defined as simplify just two properties:
+
+```json
+{
+  "serviceName": "Search With %WebSearchProvider@",
+  "displayName": "Search in Safari"
+}
+```
+
+`serviceName` is the identifier to find the service, it is often different from its display name, open `/System/Library/CoreServices/com.apple.NSServicesRestrictions.plist` to find identifiers for built-in services.
+
+If the service is built using Shortcuts, then `serviceName` will be exactly the Shortcut name.
+
+`displayName` is what we see in TextGrabber2, it can be arbitrary, choose something you like.
