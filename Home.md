@@ -26,3 +26,9 @@ A service is defined as simplify just two properties (both are required), for ex
 If the service is built using Shortcuts, then `serviceName` will be exactly the Shortcut name.
 
 `displayName` is what we see in TextGrabber2, it can be arbitrary, choose something you like.
+
+Here is an example of how we build a simple translate service using Shortcuts:
+
+<img width="720" alt="Translate" src="https://github.com/TextGrabber2-app/TextGrabber2/assets/6745066/5b70286f-52d9-4fcb-aff4-ce1b247060b0">
+
+Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` in our configuration file.
