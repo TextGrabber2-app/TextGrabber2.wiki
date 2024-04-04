@@ -23,9 +23,9 @@ A service is defined as simplify just two properties (both are required), for ex
 
 `serviceName` is the identifier to find the service, it is often different from its display name, open `/System/Library/CoreServices/com.apple.NSServicesRestrictions.plist` to find identifiers for built-in services.
 
-If the service is built using Shortcuts, then `serviceName` will be exactly the Shortcut name.
-
 `displayName` is what we see in TextGrabber2, it can be arbitrary, choose something you like.
+
+> However, if the service is built using Shortcuts, then `serviceName` will be exactly the Shortcut name.
 
 Here is an example of how we build a simple translate service using Shortcuts:
 
