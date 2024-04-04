@@ -21,9 +21,9 @@ A service is defined as simplify just two properties (both are required), for ex
 }
 ```
 
-`serviceName` is the identifier to find the service, it is often different from its display name, open `/System/Library/CoreServices/com.apple.NSServicesRestrictions.plist` to find identifiers for built-in services.
+`serviceName` is the identifier to find the service, it is often different from its display name, open `/System/Library/CoreServices/com.apple.NSServicesRestrictions.plist` to find identifiers for built-in services. Also, if an app offers services, open `TheApp.app/Contents/Info.plist` and search for `NSServices`.
 
-`displayName` is what we see in TextGrabber2, it can be arbitrary, choose something you like.
+`displayName` is just what we see in TextGrabber2. It can be arbitrary, choose something you like.
 
 > However, if the service is built using Shortcuts, then `serviceName` will be exactly the Shortcut name.
 
