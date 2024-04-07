@@ -10,7 +10,7 @@ I personally use `Shift-Command-2`, in case you're interested.
 
 ## Connect to System Services
 
-TextGrabber2 offers a way to use [system services](https://support.apple.com/guide/mac-help/mchlp1012/mac), you can easily integrate your workflows, this includes support for the [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) app.
+TextGrabber2 offers a way to use [system services](https://support.apple.com/guide/mac-help/mchlp1012/mac), you can easily integrate your workflows, this includes support for the [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) app (similarly, it works with the [Automator](https://support.apple.com/guide/automator/welcome/mac) app too).
 
 A service is defined as simplify just two properties (both are required, make sure all items are valid), for example:
 
@@ -29,7 +29,7 @@ To find names for core services, open `/System/Library/CoreServices/com.apple.NS
 
 Also, if an app offers services, open `AppName.app/Contents/Info.plist` and search for `NSServices` and `NSMenuItem`. For example, `/System/Library/Services/Summary\ Service.app/Contents/Info.plist` tells us its service name is `Summarize`.
 
-Luckily, if the service is built using Shortcuts, its `serviceName` will be exactly the Shortcut name. Here is an example of how we build a simple translate service using Shortcuts:
+Luckily, if the service is built using Shortcuts (or Automator), its `serviceName` will be exactly the Shortcut name. Here is an example of how we build a simple translate service using Shortcuts:
 
 <img width="720" alt="Translate" src="https://github.com/TextGrabber2-app/TextGrabber2/assets/6745066/5b70286f-52d9-4fcb-aff4-ce1b247060b0">
 
