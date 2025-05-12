@@ -8,6 +8,16 @@ However, pressing `Control-Shift-Command-4` can be difficult, so it is recommend
 
 I personally use `Shift-Command-2`, in case you're interested.
 
+## Limited Access
+
+On macOS 15.4 and above, you may encounter system permission controls for pasteboard access.
+
+<img width="372" alt="Access Issues" src="https://github.com/user-attachments/assets/19f1c73c-7b2d-49c9-993c-d1711ca2eef7" />
+
+To ensure TextGrabber2 works properly, it's recommended to go to **System Settings > Privacy & Security > Paste from Other Apps** and set TextGrabber2's permission to **Allow**.
+
+<img width="490" alt="System Settings" src="https://github.com/user-attachments/assets/48d369f7-5b35-4a7f-bfe0-ca0fa09dee04" />
+
 ## Connect to System Services
 
 TextGrabber2 offers a way to use [system services](https://support.apple.com/guide/mac-help/mchlp1012/mac), you can easily integrate your workflows, this includes support for the [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) app (similarly, it works with the [Automator](https://support.apple.com/guide/automator/welcome/mac) app too).
