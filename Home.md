@@ -31,9 +31,9 @@ A service is defined as simplify just two properties (both are required, make su
 }
 ```
 
-`displayName` is just what we see in TextGrabber2. It can be arbitrary, choose something you like.
+`serviceName` is the identifier to find the service, it is unique and often not human-readable.
 
-`serviceName` is the identifier to find the service, it is often different from its display name.
+`displayName` is simply what appears in TextGrabber2, can be any value you prefer. (Optional — if not specified, `serviceName` will be used instead.)
 
 To find names for core services, open `/System/Library/CoreServices/com.apple.NSServicesRestrictions.plist` (need a plist editor, like Xcode) and search for `NSServices` and `NSMenuItem`.
 
