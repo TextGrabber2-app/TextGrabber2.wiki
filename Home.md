@@ -12,7 +12,7 @@ I personally use `Shift-Command-2`, in case you're interested.
 
 On macOS 15.4 and above, you may encounter system permission controls for pasteboard access.
 
-<img width="372" alt="Access Issues" src="https://github.com/user-attachments/assets/b24ff447-00ba-46b3-beee-5fe77be1a732" />
+<img width="372" alt="Access Issues" src="https://github.com/user-attachments/assets/b7dd80ea-f4ff-4b4a-b39e-99f09809b3b3" />
 
 To ensure TextGrabber2 works properly, it's recommended to go to **System Settings > Privacy & Security > Paste from Other Apps** and set TextGrabber2's permission to **Allow**.
 
