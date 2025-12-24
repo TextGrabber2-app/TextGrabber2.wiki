@@ -46,3 +46,26 @@ Luckily, if the service is built using Shortcuts (or Automator), its `serviceNam
 Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` in our configuration file.
 
 > The output of the service will be copied back to the clipboard. It's recommended to only grab one sentence from the screen, if multiple sentences are recognized, the input will be joined with spaces.
+
+## Content Filters
+When full pasteboard access is granted to TextGrabber2, you can also define content filters to process the pasteboard automatically.
+
+Content filter rules are defined as a JSON array like this:
+
+```json
+[
+  {
+    "type": "public.utf8-plain-text",
+    "match": "[Tt]ext.+",
+    "service": "Look Up in Dictionary"
+  }
+]
+````
+
+This example includes a rule that detects the `public.utf8-plain-text` pasteboard type. When the content matches the regex `[Tt]ext.+`, it runs the system service `Look Up in Dictionary`.
+
+When `match` is not provided, the service runs without performing any checks.
+
+You can use this feature to handle pasteboard data automatically, such as purging sensitive data or normalizing content.
+
+> See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
