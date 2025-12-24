@@ -66,7 +66,7 @@ This example includes a rule that detects the `public.utf8-plain-text` pasteboar
 
 When `match` is not provided, the service runs without performing any checks.
 
-You can use this feature to handle pasteboard data automatically, such as purging sensitive data or normalizing content.
+You can use this feature to handle pasteboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the pasteboard content, make sure it does not result in an infinite loop.
 
 > After changing the content filter rules, restart the app to apply your changes.
 >
