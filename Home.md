@@ -68,4 +68,6 @@ When `match` is not provided, the service runs without performing any checks.
 
 You can use this feature to handle pasteboard data automatically, such as purging sensitive data or normalizing content.
 
+> After changing the content filter rules, restart the app to apply your changes.
+>
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
