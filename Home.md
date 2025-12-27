@@ -45,9 +45,12 @@ Luckily, if the service is built using Shortcuts (or Automator), its `serviceNam
 
 Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` in our configuration file.
 
+> [!TIP]
+>
 > The output of the service will be copied back to the clipboard. It's recommended to only grab one sentence from the screen, if multiple sentences are recognized, the input will be joined with spaces.
 
 ## Content Filters
+
 When full pasteboard access is granted to TextGrabber2, you can also define content filters to process the pasteboard automatically.
 
 Content filter rules are defined as a JSON array like this:
@@ -68,6 +71,10 @@ When `match` is not provided, the service runs without performing any checks.
 
 You can use this feature to handle pasteboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the pasteboard content, make sure it does not result in an infinite loop.
 
+> [!TIP]
+>
 > After changing the content filter rules, restart the app to apply your changes.
 >
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
+>
+> TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with pasteboard data more easily.
