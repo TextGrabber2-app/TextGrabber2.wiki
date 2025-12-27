@@ -47,7 +47,7 @@ Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` i
 
 > [!TIP]
 >
-> The output of the service will be copied back to the clipboard. It's recommended to only grab one sentence from the screen, if multiple sentences are recognized, the input will be joined with spaces.
+> The output of the service will be copied back to the clipboard. It's recommended to only grab one sentence from the screen, if multiple sentences are recognized, the input will be concatenated with spaces.
 
 ## Content Filters
 
