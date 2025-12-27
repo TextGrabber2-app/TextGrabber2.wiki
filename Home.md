@@ -10,7 +10,7 @@ I personally use `Shift-Command-2`, in case you're interested.
 
 ## Limited Access
 
-On macOS 15.4 and above, you may encounter system permission controls for pasteboard access.
+On macOS 15.4 and above, you may encounter system permission controls for clipboard access.
 
 <img width="372" alt="Access Issues" src="https://github.com/user-attachments/assets/b7dd80ea-f4ff-4b4a-b39e-99f09809b3b3" />
 
@@ -51,7 +51,7 @@ Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` i
 
 ## Content Filters
 
-When full pasteboard access is granted to TextGrabber2, you can also define content filters to process the pasteboard automatically.
+When full clipboard access is granted to TextGrabber2, you can also define content filters to process the clipboard automatically.
 
 Content filter rules are defined as a JSON array like this:
 
@@ -65,11 +65,11 @@ Content filter rules are defined as a JSON array like this:
 ]
 ````
 
-This example includes a rule that detects the `public.utf8-plain-text` pasteboard type. When the content matches the regex `[Tt]ext.+`, it runs the system service `Look Up in Dictionary`.
+This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches the regex `[Tt]ext.+`, it runs the system service `Look Up in Dictionary`.
 
 When `match` is not provided, the service runs without performing any checks.
 
-You can use this feature to handle pasteboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the pasteboard content, make sure it does not result in an infinite loop.
+You can use this feature to handle clipboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the clipboard content, make sure it does not result in an infinite loop.
 
 > [!TIP]
 >
@@ -77,4 +77,4 @@ You can use this feature to handle pasteboard data automatically, such as purgin
 >
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
 >
-> TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with pasteboard data more easily.
+> TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with clipboard data more easily.
