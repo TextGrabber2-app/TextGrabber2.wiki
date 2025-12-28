@@ -60,14 +60,14 @@ Content filter rules are defined as a JSON array like this:
   {
     "type": "public.utf8-plain-text",
     "match": "[Tt]ext.+",
-    "service": "Look Up in Dictionary"
+    "runService": "Look Up in Dictionary"
   }
 ]
 ````
 
-This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches the regex `[Tt]ext.+`, it runs the system service `Look Up in Dictionary`.
+This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches the regex `[Tt]ext.+`, it runs the system service `Look Up in Dictionary`. When `match` is not provided, the service runs without performing any checks.
 
-When `match` is not provided, the service runs without performing any checks.
+If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available.
 
 You can use this feature to handle clipboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the clipboard content, make sure it does not result in an infinite loop.
 
