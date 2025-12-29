@@ -105,7 +105,7 @@ Valid modifiers are `Shift`, `Control`, `Option`, and `Command`. See [KeyCodes](
 
 `actionName` is the menu item title shown in the app. It may vary depending on the locale. Use `TextGrabber2` as a special name to open the app.
 
-> [!TIP]
+> [!NOTE]
 >
 > All values are case-sensitive.
 >
