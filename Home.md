@@ -78,3 +78,35 @@ You can use this feature to handle clipboard data automatically, such as purging
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
 >
 > TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with clipboard data more easily.
+
+## Add Key Bindings
+
+TextGrabber2 offers a way to bind keyboard shortcuts to any action.
+
+To do this, edit the following file:
+
+```
+~/Library/Containers/app.cyan.textgrabber2/Data/Documents/key-bindings.json
+````
+
+Add key bindings following this specification:
+
+```json
+[
+  {
+    "key": "T",
+    "modifiers": ["Option", "Command"],
+    "actionName": "Translate"
+  }
+]
+````
+
+Valid modifiers are `Shift`, `Control`, `Option`, and `Command`. See [KeyCodes](https://github.com/TextGrabber2-app/TextGrabber2/blob/main/TextGrabber2/Sources/KeyCodes.swift) for valid key codes.
+
+`actionName` is the menu item title shown in the app. It may vary depending on the locale. Use `TextGrabber2` as a special name to open the app.
+
+> [!TIP]
+>
+> All values are case-sensitive.
+>
+> After changing the key binding rules, restart the app to apply your changes.
