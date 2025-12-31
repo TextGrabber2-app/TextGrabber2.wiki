@@ -93,7 +93,7 @@ You can use this feature to handle clipboard data automatically, such as purging
 
 ## Add Key Bindings
 
-TextGrabber2 offers a way to bind keyboard shortcuts to any action.
+TextGrabber2 offers a way to bind keyboard shortcuts to any action, including all built-in tools and added services.
 
 To do this, edit the following file:
 
