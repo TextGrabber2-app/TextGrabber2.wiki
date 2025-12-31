@@ -59,7 +59,7 @@ Content filter rules are defined as a JSON array like this:
 [
   {
     "type": "public.utf8-plain-text",
-    "match": "^https?:\\/\\/(x\\.com)\\/.*\\?.*",
+    "match": "(^https?:\\/\\/x\\.com\\/.*)\\?.*",
     "runService": "Handle Links"
   }
 ]
@@ -69,7 +69,17 @@ This example includes a rule that detects the `public.utf8-plain-text` content t
 
 <img width="862" height="512" alt="Handle Links" src="https://github.com/user-attachments/assets/f0d2031f-3505-4c45-9739-8ecc246751a0" />
 
-If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available.
+If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available. For example, to above x.com sanitization can be implemented as:
+
+```json
+[
+  {
+    "type": "public.utf8-plain-text",
+    "match": "(^https?:\\/\\/x\\.com\\/.*)\\?.*",
+    "replaceWith": "$1"
+  }
+]
+```
 
 You can use this feature to handle clipboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the clipboard content, make sure it does not result in an infinite loop.
 
