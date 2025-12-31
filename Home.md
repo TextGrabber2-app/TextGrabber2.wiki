@@ -59,13 +59,15 @@ Content filter rules are defined as a JSON array like this:
 [
   {
     "type": "public.utf8-plain-text",
-    "match": "[Tt]ext.+",
-    "runService": "Look Up in Dictionary"
+    "match": "^https?:\\/\\/(x\\.com)\\/.*\\?.*",
+    "runService": "Handle Links"
   }
 ]
 ````
 
-This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches the regex `[Tt]ext.+`, it runs the system service `Look Up in Dictionary`. When `match` is not provided, the service runs without performing any checks.
+This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches an x.com link (with parameters), it runs the service `Handle Links` (where you can remove the parameters from the link). When `match` is not provided, the service runs without performing any checks.
+
+<img width="862" height="512" alt="Handle Links" src="https://github.com/user-attachments/assets/f0d2031f-3505-4c45-9739-8ecc246751a0" />
 
 If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available.
 
