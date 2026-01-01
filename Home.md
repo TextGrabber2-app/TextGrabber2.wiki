@@ -45,7 +45,9 @@ Luckily, if the service is built using Shortcuts (or Automator), its `serviceNam
 
 Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` in our configuration file.
 
-> [!TIP]
+> [!NOTE]
+>
+> After changing the services configuration, restart the app to apply your changes.
 >
 > The output of the service will be copied back to the clipboard. It's recommended to only grab one sentence from the screen, if multiple sentences are recognized, the input will be concatenated with spaces.
 
@@ -83,7 +85,7 @@ If you only want to replace a pattern, leverage `match` and `replaceWith` instea
 
 You can use this feature to handle clipboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the clipboard content, make sure it does not result in an infinite loop.
 
-> [!TIP]
+> [!NOTE]
 >
 > After changing the content filter rules, restart the app to apply your changes.
 >
