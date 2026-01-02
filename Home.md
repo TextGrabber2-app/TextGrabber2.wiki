@@ -92,6 +92,8 @@ You can use this feature to handle clipboard data automatically, such as purging
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
 >
 > TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with clipboard data more easily.
+>
+> You can also use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types.
 
 ## Add Key Bindings
 
