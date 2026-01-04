@@ -129,7 +129,7 @@ Valid modifiers are `Shift`, `Control`, `Option`, and `Command`. See [KeyCodes](
 
 ## User Defaults
 
-You can use the following `defaults` keys to customize certain behaviors of the app:
+You can use the following `defaults` keys to customize certain behaviors of the app (bundle identifier: `app.cyan.textgrabber2`):
 
 ### general.disable-updates
 
