@@ -126,3 +126,23 @@ Valid modifiers are `Shift`, `Control`, `Option`, and `Command`. See [KeyCodes](
 > All values are case-sensitive.
 >
 > After changing the key binding rules, restart the app to apply your changes.
+
+## User Defaults
+
+You can use the below defaults keys to change some behaviors of the app:
+
+### general.disable-updates
+
+Disable app updates entirely.
+
+### general.status-bar-icon
+
+Use a different status bar icon ([SF Symbol](https://developer.apple.com/sf-symbols/)).
+
+### pasteboard.observe-interval
+
+Change the pasteboard observe frequency (in seconds).
+
+> [!TIP]
+>
+> Check https://macos-defaults.com/ to learn how to use the `defaults` command.
