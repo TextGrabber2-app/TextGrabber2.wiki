@@ -129,20 +129,20 @@ Valid modifiers are `Shift`, `Control`, `Option`, and `Command`. See [KeyCodes](
 
 ## User Defaults
 
-You can use the below defaults keys to change some behaviors of the app:
+You can use the following `defaults` keys to customize certain behaviors of the app:
 
 ### general.disable-updates
 
-Disable app updates entirely.
+Disables app updates entirely.
 
 ### general.status-bar-icon
 
-Use a different status bar icon ([SF Symbol](https://developer.apple.com/sf-symbols/)).
+Specifies an alternative status bar icon using an [SF Symbol](https://developer.apple.com/sf-symbols/).
 
 ### pasteboard.observe-interval
 
-Change the pasteboard observe frequency (in seconds).
+Sets the pasteboard polling interval, in seconds.
 
 > [!TIP]
->
-> Check https://macos-defaults.com/ to learn how to use the `defaults` command.
+>  
+> Check https://macos-defaults.com/ for a practical guide on using the `defaults` command.
