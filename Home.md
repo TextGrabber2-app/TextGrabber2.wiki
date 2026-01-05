@@ -71,6 +71,8 @@ This example includes a rule that detects the `public.utf8-plain-text` content t
 
 <img width="862" alt="Handle Links" src="https://github.com/user-attachments/assets/f0d2031f-3505-4c45-9739-8ecc246751a0" />
 
+To exclude specific source applications, set the `sourceApp` parameter to the application name. For example, you can clear certain items only when the user copies content from PowerPoint.
+
 If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available. For example, the above `x.com` sanitization can be implemented as:
 
 ```json
