@@ -69,7 +69,7 @@ Content filter rules are defined as a JSON array like this:
 
 This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches an x.com link (with parameters), it runs the service `Handle Links` (where you can remove the parameters from the link). When `match` is not provided, the service runs without performing any checks.
 
-<img width="862" height="512" alt="Handle Links" src="https://github.com/user-attachments/assets/f0d2031f-3505-4c45-9739-8ecc246751a0" />
+<img width="862" alt="Handle Links" src="https://github.com/user-attachments/assets/f0d2031f-3505-4c45-9739-8ecc246751a0" />
 
 If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available. For example, to above x.com sanitization can be implemented as:
 
