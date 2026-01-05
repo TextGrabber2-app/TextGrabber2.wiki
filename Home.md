@@ -61,7 +61,7 @@ Content filter rules are defined as a JSON array like this:
 [
   {
     "type": "public.utf8-plain-text",
-    "match": "(^https?:\\/\\/x\\.com\\/.*)\\?.*",
+    "match": "(https?:\\/\\/x\\.com\\/.*)\\?.*",
     "runService": "Handle Links"
   }
 ]
@@ -77,7 +77,7 @@ If you only want to replace a pattern, leverage `match` and `replaceWith` instea
 [
   {
     "type": "public.utf8-plain-text",
-    "match": "(^https?:\\/\\/x\\.com\\/.*)\\?.*",
+    "match": "(https?:\\/\\/x\\.com\\/.*)\\?.*",
     "replaceWith": "$1"
   }
 ]
