@@ -71,7 +71,7 @@ This example includes a rule that detects the `public.utf8-plain-text` content t
 
 <img width="862" alt="Handle Links" src="https://github.com/user-attachments/assets/f0d2031f-3505-4c45-9739-8ecc246751a0" />
 
-If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available. For example, to above x.com sanitization can be implemented as:
+If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available. For example, the above `x.com` sanitization can be implemented as:
 
 ```json
 [
@@ -93,7 +93,7 @@ You can use this feature to handle clipboard data automatically, such as purging
 >
 > TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with clipboard data more easily.
 >
-> You can also use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types.
+> Content types are often [Uniform Type Identifier](https://en.wikipedia.org/wiki/Uniform_Type_Identifier) if they are public (for example, you can use `public.text` to match both `public.utf8-plain-text` and `public.html`). You can use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types.
 
 ## Add Key Bindings
 
