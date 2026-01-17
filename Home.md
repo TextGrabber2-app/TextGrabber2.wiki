@@ -97,6 +97,8 @@ You can use this feature to handle clipboard data automatically, such as purging
 >
 > Content types are often [Uniform Type Identifier](https://en.wikipedia.org/wiki/Uniform_Type_Identifier) if they are public (for example, you can use `public.text` to match both `public.utf8-plain-text` and `public.html`).
 >
+> To include multiple values in `type` and `sourceApp`, use commas as separators, such as `public.tiff, com.adobe.pdf`.
+>
 > You are welcomed to use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types.
 
 ## Add Key Bindings
