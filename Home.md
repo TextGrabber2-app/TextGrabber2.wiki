@@ -174,15 +174,27 @@ You can use the following `defaults` keys to customize certain behaviors of the 
 
 ### general.disable-updates
 
-Disables app updates entirely.
+Disables app updates entirely:
+
+```
+defaults write app.cyan.textgrabber2 general.disable-updates -bool true
+```
 
 ### general.status-bar-icon
 
-Specifies an alternative status bar icon using an [SF Symbol](https://developer.apple.com/sf-symbols/).
+Specifies an alternative status bar icon using an [SF Symbol](https://developer.apple.com/sf-symbols/):
+
+```
+defaults write app.cyan.textgrabber2 general.status-bar-icon bolt
+```
 
 ### pasteboard.observe-interval
 
-Sets the pasteboard polling interval, in seconds.
+Sets the pasteboard polling interval, in seconds:
+
+```
+defaults write app.cyan.textgrabber2 pasteboard.observe-interval 0.2
+```
 
 > [!TIP]
 >  
