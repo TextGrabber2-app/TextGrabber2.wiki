@@ -124,11 +124,13 @@ interface ContentRule {
 
 To include multiple values in `type` and `sourceApp`, use commas as separators, such as `public.tiff, com.adobe.pdf`.
 
+Types are often [Uniform Type Identifier](https://en.wikipedia.org/wiki/Uniform_Type_Identifier) if they are public (for example, you can use `public.text` to match both `public.utf8-plain-text` and `public.html`).
+
+You can use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types.
+
 > [!NOTE]
 >
 > After changing the content filter rules, restart the app to apply your changes.
->
-> You can use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types. Types are often [Uniform Type Identifier](https://en.wikipedia.org/wiki/Uniform_Type_Identifier) if they are public (for example, you can use `public.text` to match both `public.utf8-plain-text` and `public.html`).
 >
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
 >
