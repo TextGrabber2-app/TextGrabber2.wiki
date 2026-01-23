@@ -83,9 +83,44 @@ If you only want to replace a pattern, leverage `match` and `replaceWith` instea
 ]
 ```
 
-To exclude specific source applications, set the `sourceApp` parameter to the application name. For example, you can clear certain items only when the user copies content from PowerPoint.
+If you want to clear some content types, you can use the `clearTypes` parameter:
+
+```json
+[
+  {
+    "type": "org.chromium.source-url",
+    "match": "https:\\/\\/web\\.telegram\\.org.*",
+    "clearTypes": ["public.html", "public.rtf"]
+  }
+]
+```
+
+To exclude specific source applications, set the `sourceApp` parameter to the application name. For example, you can clear certain items only when the user copies content from Microsoft PowerPoint:
+
+```json
+[
+  {
+    "type": "public.tiff, com.adobe.pdf",
+    "sourceApp": "Microsoft PowerPoint",
+    "replaceWith": ""
+  }
+]
+```
 
 You can use this feature to handle clipboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the clipboard content, make sure it does not result in an infinite loop.
+
+### Full Specs
+
+```ts
+interface ContentRule {
+  type: string;
+  match?: string;
+  sourceApp?: string;
+  runService?: string;
+  replaceWith?: string;
+  clearTypes?: [string];
+};
+```
 
 > [!NOTE]
 >
@@ -93,11 +128,11 @@ You can use this feature to handle clipboard data automatically, such as purging
 >
 > See [Connect to System Services](#connect-to-system-services) for the specification of a system service.
 >
-> TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with clipboard data more easily.
->
 > Content types are often [Uniform Type Identifier](https://en.wikipedia.org/wiki/Uniform_Type_Identifier) if they are public (for example, you can use `public.text` to match both `public.utf8-plain-text` and `public.html`).
 >
 > To include multiple values in `type` and `sourceApp`, use commas as separators, such as `public.tiff, com.adobe.pdf`.
+>
+> TextGrabber2 provides several handy [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) actions for working with clipboard data more easily.
 >
 > You are welcomed to use my [WhatCopied](https://github.com/WhatCopied-app/WhatCopied) app to debug clipboard types.
 
