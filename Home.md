@@ -55,16 +55,19 @@ Make sure `Services Menu` is checked, and use `Translate` as the `serviceName` i
 
 When full clipboard access is granted to TextGrabber2, you can also define content filters to process the clipboard automatically.
 
-Content filter rules are defined as a JSON array like this:
+Content filter rules are defined as the `items` array in `content-filters.json`:
 
 ```json
-[
-  {
-    "type": "public.utf8-plain-text",
-    "match": "(https?:\\/\\/x\\.com\\/.*)\\?.*",
-    "runService": "Handle Links"
-  }
-]
+{
+  "$schema": "https://raw.githubusercontent.com/TextGrabber2-app/schemas/main/content-filters.json",
+  "items": [
+    {
+      "type": "public.utf8-plain-text",
+      "match": "(https?:\\/\\/x\\.com\\/.*)\\?.*",
+      "runService": "Handle Links"
+    }
+  ]
+}
 ````
 
 This example includes a rule that detects the `public.utf8-plain-text` content type. When the content matches an x.com link (with parameters), it runs the service `Handle Links` (where you can remove the parameters from the link). When `match` is not provided, the service runs without performing any checks.
@@ -74,37 +77,31 @@ This example includes a rule that detects the `public.utf8-plain-text` content t
 If you only want to replace a pattern, leverage `match` and `replaceWith` instead of `runService`, regex variables are available. For example, the above `x.com` sanitization can be implemented as:
 
 ```json
-[
-  {
-    "type": "public.utf8-plain-text",
-    "match": "(https?:\\/\\/x\\.com\\/.*)\\?.*",
-    "replaceWith": "$1"
-  }
-]
+{
+  "type": "public.utf8-plain-text",
+  "match": "(https?:\\/\\/x\\.com\\/.*)\\?.*",
+  "replaceWith": "$1"
+}
 ```
 
 If you want to clear some content types, you can use the `clearTypes` parameter:
 
 ```json
-[
-  {
-    "type": "org.chromium.source-url",
-    "match": "https:\\/\\/web\\.telegram\\.org.*",
-    "clearTypes": ["public.html", "public.rtf"]
-  }
-]
+{
+  "type": "org.chromium.source-url",
+  "match": "https:\\/\\/web\\.telegram\\.org.*",
+  "clearTypes": ["public.html", "public.rtf"]
+}
 ```
 
 To exclude specific source applications, set the `sourceApp` parameter to the application name. For example, you can clear certain items only when the user copies content from Microsoft PowerPoint:
 
 ```json
-[
-  {
-    "type": "public.tiff, com.adobe.pdf",
-    "sourceApp": "Microsoft PowerPoint",
-    "replaceWith": ""
-  }
-]
+{
+  "type": "public.tiff, com.adobe.pdf",
+  "sourceApp": "Microsoft PowerPoint",
+  "replaceWith": ""
+}
 ```
 
 You can use this feature to handle clipboard data automatically, such as purging sensitive data or normalizing content. Note that if a service modifies the clipboard content, make sure it does not result in an infinite loop.
@@ -149,13 +146,16 @@ To do this, edit the following file:
 Add key bindings following this specification:
 
 ```json
-[
-  {
-    "key": "T",
-    "modifiers": ["Option", "Command"],
-    "actionName": "Translate"
-  }
-]
+{
+  "$schema": "https://raw.githubusercontent.com/TextGrabber2-app/schemas/main/key-bindings.json",
+  "items": [
+    {
+      "key": "T",
+      "modifiers": ["Option", "Command"],
+      "actionName": "Translate"
+    }
+  ]
+}
 ````
 
 Valid modifiers are `Shift`, `Control`, `Option`, and `Command`. See [KeyCodes](https://github.com/TextGrabber2-app/TextGrabber2/blob/main/TextGrabber2/Sources/KeyCodes.swift) for valid key codes.
